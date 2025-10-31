@@ -1,63 +1,67 @@
-# Go-RPC-Chat-App
+# Go-RPCp
 
-## 🎯 Project Overview
-A simple chat application built in **Go** using **RPC (Remote Procedure Call)**.  
-It allows multiple clients to send and view messages through a central server.
+## Overview
+A simple chat application built in **Go** using **RPC**.  
+It allows multiple clients to send and view messages through a central server.tory to clients.
 
+## Recording
 🎥 **Demo Video:** [Watch on Google Drive](https://drive.google.com/file/d/1-24iMOae6ui6Bzgj3vNRs6kdyg6wa2iu/view?usp=sharing)
 
----
+## Features
+- Multiple clients can connect (Client 1, Client 2, etc.)
+- Server keeps a record of all messages
+- Each message shows the client name and text
+- Clients can view full chat history after every message
+- Type `exit` to quit the chat
+- Handles server connection errors gracefully
 
-## 🧩 Project Structure
-```
-/server
-  main.go     ← Chat server code
-/client
-  main.go     ← Chat client code
-README.md     ← This file
-```
-
----
-
-## ⚙️ Requirements
-- Go (version 1.20+)
-- TCP connection between client and server (localhost or LAN)
-
----
-
-## 🚀 How to Run
+## How to Run
 
 ### 1. Start the Server
 ```bash
-cd server
-go run main.go
+go run server.go
 ```
-You should see:
+
+Output:
 ```
 Chat server is running on port 1234...
 ```
 
 ### 2. Start the Client
+Open a **new terminal** for each client and run:
 ```bash
-cd client
-go run main.go
+go run client.go
 ```
-Enter your name and start chatting!  
-Type messages and press **Enter** to send.  
-Type `exit` to quit the chat.
 
----
+Example:
+```
+Enter your name: Client 1
+> Hello
+--- Chat History ---
+Client 1: Hello
+--------------------
+```
 
-## 📝 Notes
-- This project is for educational use only.
-- You can expand it by adding:
-  - Multiple chat rooms
-  - Message encryption
-  - User authentication
-  - GUI interface
+### 3. Exit the Chat
+Type:
+```
+exit
+```
+to leave the chatroom.
 
----
+## Example Output
+```
+Client 1: Hello everyone!
+Client 2: Hi Client 1!
+Client 1: How are you?
+Client 2: I'm good!
+```
 
-## 👨‍💻 Author
-Developed by **M7med Elsayed**  
-Faculty of Engineering, Tanta University
+## Files
+```
+Simple_Chatroom/
+├── server.go
+├── client.go
+└── README.md
+```
+
